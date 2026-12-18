@@ -8,11 +8,12 @@ void setup() {
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
   fill(255,255,255);
+  strokeWeight(mouseY/2);
   
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
-  strokeWeight(10)
+  strokeWeight(mouseX/10)
   triangle(10,10,100,10,100,100)
   fill(200,50,50)
   ellipse(48,335,200,400)
@@ -20,10 +21,16 @@ void draw(){
   ellipse(226,335,200,400)
   ellipse(226,33,60,100)
   ellipse(26,33,60,100)
+
   fill(10,79,02)
   ellipse(26,33,60,100)
-  fill(100,6,07)
+
+  fill(255,204,203)
+  ellipse(170,170,200,200)
+
+  fill(50,110,0)
   ellipse(26,33,60,100)
+  ellipse(170,170,100,100)
   
 
   
